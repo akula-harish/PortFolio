@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/akula-harish/PortFolio/static/css/main.f855e6bc.css",
-    "main.js": "/akula-harish/PortFolio/static/js/main.c145a862.js",
-    "static/js/453.ad7768ec.chunk.js": "/akula-harish/PortFolio/static/js/453.ad7768ec.chunk.js",
-    "static/media/logo.svg": "/akula-harish/PortFolio/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
-    "index.html": "/akula-harish/PortFolio/index.html",
-    "main.f855e6bc.css.map": "/akula-harish/PortFolio/static/css/main.f855e6bc.css.map",
-    "main.c145a862.js.map": "/akula-harish/PortFolio/static/js/main.c145a862.js.map",
-    "453.ad7768ec.chunk.js.map": "/akula-harish/PortFolio/static/js/453.ad7768ec.chunk.js.map"
+    "main.css": "/portfolio/static/css/main.f855e6bc.css",
+    "main.js": "/portfolio/static/js/main.cebdafbd.js",
+    "static/js/453.ad7768ec.chunk.js": "/portfolio/static/js/453.ad7768ec.chunk.js",
+    "static/media/logo.svg": "/portfolio/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/portfolio/index.html",
+    "main.f855e6bc.css.map": "/portfolio/static/css/main.f855e6bc.css.map",
+    "main.cebdafbd.js.map": "/portfolio/static/js/main.cebdafbd.js.map",
+    "453.ad7768ec.chunk.js.map": "/portfolio/static/js/453.ad7768ec.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.c145a862.js"
+    "static/js/main.cebdafbd.js"
   ]
 }
